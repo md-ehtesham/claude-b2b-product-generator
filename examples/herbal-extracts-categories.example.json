@@ -1,0 +1,265 @@
+[
+  {
+    "id": "standardized-herbal-extracts",
+    "name": "Standardized Herbal Extracts",
+    "slug": "standardized-herbal-extracts",
+    "description": "Premium standardized herbal extracts with guaranteed potency and bioactive compound concentrations. Our standardized extracts ensure consistent quality and efficacy for supplement manufacturers and nutraceutical brands. All products are tested by HPLC/UV-Vis for accurate standardization.",
+    "metaTitle": "Standardized Herbal Extracts | Bulk Wholesale Supplier | GMP Certified",
+    "metaDescription": "Premium standardized herbal extracts with guaranteed assay. HPLC tested, GMP certified. Bulk quantities for supplement manufacturers. COA & samples available.",
+    "image": "https://images.unsplash.com/photo-herbal-extracts-category",
+    "subcategories": [
+      {
+        "id": "ayurvedic-extracts",
+        "name": "Ayurvedic Extracts",
+        "slug": "ayurvedic-extracts",
+        "description": "Traditional Ayurvedic herbal extracts standardized to active compounds. Includes adaptogenic herbs, metabolic supporters, and wellness formulations backed by ancient wisdom and modern science.",
+        "parentCategory": "standardized-herbal-extracts"
+      },
+      {
+        "id": "tcm-extracts",
+        "name": "Traditional Chinese Medicine Extracts",
+        "slug": "traditional-chinese-medicine-extracts",
+        "description": "High-quality TCM herbal extracts standardized to bioactive markers. Sourced from authentic botanicals and processed using modern extraction technology while preserving traditional efficacy.",
+        "parentCategory": "standardized-herbal-extracts"
+      },
+      {
+        "id": "western-herbal-extracts",
+        "name": "Western Herbal Extracts",
+        "slug": "western-herbal-extracts",
+        "description": "Standardized Western botanical extracts including European and North American herbs. Clinically researched ingredients for cognitive health, immune support, and overall wellness.",
+        "parentCategory": "standardized-herbal-extracts"
+      },
+      {
+        "id": "adaptogenic-extracts",
+        "name": "Adaptogenic Extracts",
+        "slug": "adaptogenic-extracts",
+        "description": "Premium adaptogenic herbal extracts that support stress resilience, energy balance, and homeostasis. Standardized to active compounds for reliable adaptogenic benefits.",
+        "parentCategory": "standardized-herbal-extracts"
+      }
+    ]
+  },
+  {
+    "id": "organic-herbal-extracts",
+    "name": "Organic Herbal Extracts",
+    "slug": "organic-herbal-extracts",
+    "description": "Certified organic herbal extracts sourced from pesticide-free, sustainably grown botanicals. USDA Organic, EU Organic, and India Organic certified. Perfect for brands targeting the natural and organic wellness market.",
+    "metaTitle": "Certified Organic Herbal Extracts | USDA & EU Organic | Bulk Supplier",
+    "metaDescription": "100% organic herbal extracts. USDA, EU, and India Organic certified. Pesticide-free, sustainably sourced. Bulk wholesale for natural supplement brands.",
+    "image": "https://images.unsplash.com/photo-organic-herbs",
+    "subcategories": [
+      {
+        "id": "usda-organic-certified",
+        "name": "USDA Organic Certified",
+        "slug": "usda-organic-certified",
+        "description": "USDA Organic certified herbal extracts meeting strict US organic standards. Ideal for North American supplement brands and natural product companies.",
+        "parentCategory": "organic-herbal-extracts"
+      },
+      {
+        "id": "eu-organic-certified",
+        "name": "EU Organic Certified",
+        "slug": "eu-organic-certified",
+        "description": "EU Organic certified botanical extracts compliant with European organic regulations. Perfect for European markets and international distribution.",
+        "parentCategory": "organic-herbal-extracts"
+      },
+      {
+        "id": "india-organic-certified",
+        "name": "India Organic Certified",
+        "slug": "india-organic-certified",
+        "description": "India Organic (NPOP) certified herbal extracts from traditional Ayurvedic and Indian botanicals. Supports the growing organic wellness market in Asia and globally.",
+        "parentCategory": "organic-herbal-extracts"
+      }
+    ]
+  },
+  {
+    "id": "branded-ingredients",
+    "name": "Branded Ingredients",
+    "slug": "branded-ingredients",
+    "description": "Premium branded and trademarked herbal ingredients backed by clinical research, patents, and quality guarantees. These are the gold standard ingredients trusted by leading supplement brands worldwide.",
+    "metaTitle": "Branded Herbal Ingredients | Patented Formulations | Premium B2B Supplier",
+    "metaDescription": "Clinically researched branded ingredients. KSM-66, Sensoril, Curcuwin, and more. Patented formulations with proven efficacy. Bulk wholesale available.",
+    "image": "https://images.unsplash.com/photo-premium-supplements",
+    "subcategories": [
+      {
+        "id": "patented-formulations",
+        "name": "Patented Formulations",
+        "slug": "patented-formulations",
+        "description": "Patented herbal formulations with proprietary extraction methods and enhanced bioavailability. Backed by intellectual property and clinical validation.",
+        "parentCategory": "branded-ingredients"
+      },
+      {
+        "id": "trademarked-blends",
+        "name": "Trademarked Blends",
+        "slug": "trademarked-blends",
+        "description": "Trademarked herbal blends and branded ingredients recognized for quality and efficacy. Includes KSM-66, Sensoril, Curcuwin, and other premium brands.",
+        "parentCategory": "branded-ingredients"
+      }
+    ]
+  },
+  {
+    "id": "vitamins-minerals",
+    "name": "Vitamins & Minerals",
+    "slug": "vitamins-minerals",
+    "description": "High-purity vitamins and mineral compounds for dietary supplements and nutraceutical formulations. USP/BP/EP grade available. Includes both synthetic and natural-source vitamins with comprehensive COA documentation.",
+    "metaTitle": "Bulk Vitamins & Minerals | USP Grade | Pharmaceutical Quality Supplier",
+    "metaDescription": "High-purity vitamins and minerals. USP/BP/EP grade. Water-soluble, fat-soluble, and mineral compounds. Bulk wholesale for supplement manufacturers.",
+    "image": "https://images.unsplash.com/photo-vitamins-minerals",
+    "subcategories": [
+      {
+        "id": "water-soluble-vitamins",
+        "name": "Water-Soluble Vitamins",
+        "slug": "water-soluble-vitamins",
+        "description": "High-purity water-soluble vitamins including B-complex and Vitamin C. Available in multiple forms (salts, coated, sustained-release) for diverse formulation needs.",
+        "parentCategory": "vitamins-minerals"
+      },
+      {
+        "id": "fat-soluble-vitamins",
+        "name": "Fat-Soluble Vitamins",
+        "slug": "fat-soluble-vitamins",
+        "description": "Premium fat-soluble vitamins A, D, E, and K in various forms. Oil-soluble and dry powder forms available for different supplement formats.",
+        "parentCategory": "vitamins-minerals"
+      },
+      {
+        "id": "mineral-compounds",
+        "name": "Mineral Compounds",
+        "slug": "mineral-compounds",
+        "description": "Bioavailable mineral compounds including chelated minerals, organic salts, and elemental minerals. High absorption forms for maximum efficacy.",
+        "parentCategory": "vitamins-minerals"
+      },
+      {
+        "id": "vitamin-blends",
+        "name": "Vitamin Blends",
+        "slug": "vitamin-blends",
+        "description": "Pre-formulated vitamin blends and multivitamin premixes. Customizable ratios for specific target demographics and health goals.",
+        "parentCategory": "vitamins-minerals"
+      }
+    ]
+  },
+  {
+    "id": "probiotics-enzymes",
+    "name": "Probiotics & Enzymes",
+    "slug": "probiotics-enzymes",
+    "description": "Live probiotic cultures and digestive enzymes for gut health and microbiome support. Guaranteed CFU counts, stability-tested strains, and comprehensive enzyme formulations for supplement manufacturers.",
+    "metaTitle": "Bulk Probiotics & Enzymes | Guaranteed CFU | Shelf-Stable Strains",
+    "metaDescription": "Premium probiotics with guaranteed CFU counts. Lactobacillus, Bifidobacterium, spore-based strains. Digestive enzymes. Bulk supplier for supplement brands.",
+    "image": "https://images.unsplash.com/photo-probiotics",
+    "subcategories": [
+      {
+        "id": "lactobacillus-strains",
+        "name": "Lactobacillus Strains",
+        "slug": "lactobacillus-strains",
+        "description": "High-potency Lactobacillus probiotic strains including acidophilus, rhamnosus, plantarum, and casei. Shelf-stable and enteric-coated options available.",
+        "parentCategory": "probiotics-enzymes"
+      },
+      {
+        "id": "bifidobacterium-strains",
+        "name": "Bifidobacterium Strains",
+        "slug": "bifidobacterium-strains",
+        "description": "Clinically researched Bifidobacterium strains for gut and immune health. Includes longum, bifidum, lactis, and infantis with guaranteed viability.",
+        "parentCategory": "probiotics-enzymes"
+      },
+      {
+        "id": "spore-based-probiotics",
+        "name": "Spore-Based Probiotics",
+        "slug": "spore-based-probiotics",
+        "description": "Highly stable spore-forming probiotics including Bacillus coagulans and subtilis. Survives stomach acid and heat without refrigeration.",
+        "parentCategory": "probiotics-enzymes"
+      },
+      {
+        "id": "digestive-enzymes",
+        "name": "Digestive Enzymes",
+        "slug": "digestive-enzymes",
+        "description": "Comprehensive digestive enzyme formulations including proteases, lipases, amylases, and specialty enzymes. Plant-based and animal-based options.",
+        "parentCategory": "probiotics-enzymes"
+      }
+    ]
+  },
+  {
+    "id": "bulk-formulations",
+    "name": "Bulk Formulations",
+    "slug": "bulk-formulations",
+    "description": "Pre-mixed herbal formulations and custom blending services for supplement manufacturers. Reduce manufacturing complexity with our ready-to-encapsulate blends and custom formulation development.",
+    "metaTitle": "Bulk Herbal Formulations | Custom Blending | Private Label Manufacturing",
+    "metaDescription": "Pre-mixed supplement formulations and custom blending services. Ready-to-encapsulate blends. Private label and contract manufacturing. Bulk wholesale.",
+    "image": "https://images.unsplash.com/photo-manufacturing-facility",
+    "subcategories": [
+      {
+        "id": "pre-mixed-blends",
+        "name": "Pre-Mixed Blends",
+        "slug": "pre-mixed-blends",
+        "description": "Ready-to-use herbal and vitamin blends for specific health goals. Stress relief, immune support, energy, sleep, and more. Just encapsulate and brand.",
+        "parentCategory": "bulk-formulations"
+      },
+      {
+        "id": "custom-formulation-services",
+        "name": "Custom Formulation Services",
+        "slug": "custom-formulation-services",
+        "description": "Professional formulation development services. Work with our R&D team to create proprietary blends tailored to your brand and target market.",
+        "parentCategory": "bulk-formulations"
+      }
+    ]
+  },
+  {
+    "id": "plant-powders",
+    "name": "Plant Powders",
+    "slug": "plant-powders",
+    "description": "Whole plant powders and botanicals for superfood blends, protein powders, and wellness formulations. Spray-dried, freeze-dried, and raw powders available in bulk quantities.",
+    "metaTitle": "Bulk Plant Powders | Superfood Ingredients | Wholesale Botanical Supplier",
+    "metaDescription": "Premium plant powders and superfood ingredients. Spray-dried, freeze-dried, and raw powders. Organic options available. Bulk wholesale for health brands.",
+    "image": "https://images.unsplash.com/photo-superfood-powders",
+    "subcategories": [
+      {
+        "id": "spray-dried-powders",
+        "name": "Spray-Dried Powders",
+        "slug": "spray-dried-powders",
+        "description": "Spray-dried fruit and vegetable powders with concentrated nutrients and flavors. High solubility for beverage applications and supplement blends.",
+        "parentCategory": "plant-powders"
+      },
+      {
+        "id": "freeze-dried-powders",
+        "name": "Freeze-Dried Powders",
+        "slug": "freeze-dried-powders",
+        "description": "Premium freeze-dried botanical powders retaining maximum nutrients, enzymes, and bioactive compounds. Superior quality for superfood formulations.",
+        "parentCategory": "plant-powders"
+      },
+      {
+        "id": "raw-botanical-powders",
+        "name": "Raw Botanical Powders",
+        "slug": "raw-botanical-powders",
+        "description": "Minimally processed raw plant powders for traditional and whole-food supplement applications. Ground from dried herbs, roots, and leaves.",
+        "parentCategory": "plant-powders"
+      }
+    ]
+  },
+  {
+    "id": "botanical-derivatives",
+    "name": "Botanical Derivatives",
+    "slug": "botanical-derivatives",
+    "description": "Specialized botanical derivatives including essential oils, CO2 extracts, and isolated phytonutrients. High-purity bioactive compounds for cosmetics, aromatherapy, and advanced nutraceutical formulations.",
+    "metaTitle": "Botanical Derivatives | Essential Oils | CO2 Extracts | Bulk Supplier",
+    "metaDescription": "Premium botanical derivatives and isolates. Essential oils, CO2 extracts, phytonutrients. High purity for cosmetics and nutraceuticals. Bulk wholesale.",
+    "image": "https://images.unsplash.com/photo-essential-oils",
+    "subcategories": [
+      {
+        "id": "essential-oils",
+        "name": "Essential Oils",
+        "slug": "essential-oils",
+        "description": "Pure therapeutic-grade essential oils for aromatherapy, cosmetics, and natural wellness products. GC/MS tested for purity and authenticity.",
+        "parentCategory": "botanical-derivatives"
+      },
+      {
+        "id": "co2-extracts",
+        "name": "CO2 Extracts",
+        "slug": "co2-extracts",
+        "description": "Supercritical CO2 extracts preserving full-spectrum plant compounds without solvent residues. Superior purity for premium formulations.",
+        "parentCategory": "botanical-derivatives"
+      },
+      {
+        "id": "isolated-compounds",
+        "name": "Isolated Phytonutrients",
+        "slug": "isolated-phytonutrients",
+        "description": "High-purity isolated bioactive compounds including flavonoids, alkaloids, glycosides, and terpenes. 95%+ purity for targeted health applications.",
+        "parentCategory": "botanical-derivatives"
+      }
+    ]
+  }
+]
